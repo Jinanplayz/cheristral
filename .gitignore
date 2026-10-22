@@ -13,3 +13,7 @@ npm-debug.log*
 .env
 .env.local
 .env.*.local
+
+# Rendered promo videos and render scratch. The source in promo/src is small and can be committed.
+promo/*.mp4
+promo/out/

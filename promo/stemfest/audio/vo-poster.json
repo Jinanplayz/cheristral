@@ -1,0 +1,80 @@
+{
+ "text": "Scan this QR code, or open the link, to register for Stem Fest twenty twenty-six!",
+ "words": [
+  {
+   "word": "Scan",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "word": "this",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": "QR",
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "word": "code,",
+   "start": 1.12,
+   "end": 1.68
+  },
+  {
+   "word": "or",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "open",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "word": "the",
+   "start": 2.32,
+   "end": 2.36
+  },
+  {
+   "word": "link,",
+   "start": 2.4,
+   "end": 2.88
+  },
+  {
+   "word": "to",
+   "start": 2.92,
+   "end": 2.96
+  },
+  {
+   "word": "register",
+   "start": 3.04,
+   "end": 3.52
+  },
+  {
+   "word": "for",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "word": "Stem",
+   "start": 3.76,
+   "end": 4
+  },
+  {
+   "word": "Fest",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "word": "twenty",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "word": "twenty-six!",
+   "start": 4.96,
+   "end": 6
+  }
+ ]
+}
