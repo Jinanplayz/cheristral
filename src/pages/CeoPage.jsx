@@ -96,7 +96,7 @@ const cv = {
     },
     {
       title: 'Lartsire Studios',
-      meta: 'Founder, Developer & Game Designer',
+      meta: 'Founder, Developer & Game Designer · Present',
       description:
         'Founded a six-person team to design, build and launch original Roblox games. Currently in early development, with the focus on core gameplay loops, rapid prototyping, progression and economy design, and iterative playtesting ahead of a first launch and ongoing LiveOps.',
     },
